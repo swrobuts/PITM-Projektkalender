@@ -49,6 +49,17 @@ h1{font-family:"Mountains of Christmas","Bradley Hand","Segoe Print",Georgia,ser
 .fire-controls button{border:1px solid #e6ca82aa;border-radius:24px;padding:11px 17px;background:#142034d9;color:#fff4d0;font:500 .9rem system-ui,sans-serif;box-shadow:0 5px 16px #0008}
 .fire-controls .continue{background:#f9e3a9;color:#473421;border-color:#f9e3a9;font-weight:650}
 @media(prefers-reduced-motion:reduce){.fire-title{transition:none!important}}
+
+/* Large storybook scene: keep breathing space, give the illustration the stage. */
+main{max-width:1390px;padding:24px clamp(14px,2.4vw,36px) 25px}
+.heading{margin-bottom:20px}
+h1{font-size:clamp(3.1rem,7.2vw,5.6rem);line-height:.98;margin-bottom:15px}
+.title-sub{font-size:.68em;margin-top:7px}
+.title-line .flourish{font-size:.35em}
+.controls{margin-top:17px}
+.frame{max-width:1240px}
+@media(min-width:1050px){main{max-width:1390px}.frame{max-width:1240px}}
+@media(max-width:600px){main{padding:18px 7px 22px}.heading{margin-bottom:18px}h1{font-size:clamp(2.8rem,12vw,4.25rem)}.title-sub{font-size:.67em;margin-top:4px}.scene{aspect-ratio:3/4}.controls{margin-top:14px}}
 </style></head>
 <body><main><div class="heading"><p class="eyebrow">Projekt- und IT-Management · Weihnachten 2026</p><h1><span class="title-line"><span class="flourish" aria-hidden="true">✧</span>Zehn Türchen<span class="flourish" aria-hidden="true">✧</span></span><span class="title-sub">für Ihr Datenprojekt</span></h1><div class="controls"><button id="music" type="button" aria-pressed="false">♫ Musik einschalten</button><button id="snow-toggle" type="button" aria-pressed="true">❄ Schnee an</button><label class="snow-control" for="snow-density"><span aria-hidden="true">❄</span><input id="snow-density" type="range" min="1" max="5" step="1" value="3" aria-label="Schneefall-Intensität" aria-valuetext="Mittlerer Schneefall"><span aria-hidden="true">❄</span></label></div><p class="preview" id="preview">Vorschau für die Lehre · Alle Türchen lassen sich öffnen.</p></div>
 <div class="frame"><div class="scene" id="scene" aria-label="Verschneites Weihnachtsdorf mit zehn Türchen"><div class="vignette" aria-hidden="true"></div><div class="snow" id="snow" aria-hidden="true"></div><div class="deer" aria-hidden="true"><img src="rentier.png" alt="" width="480" height="320"><span class="deer-bell" aria-hidden="true">✧</span></div><div class="doors" id="doors"></div><div class="toast" id="toast" role="status"></div></div></div>
